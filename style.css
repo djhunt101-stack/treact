@@ -298,8 +298,9 @@ header .row {
     max-width: 786px;
 }
 
-.header_-customers {
+.header__customers {
     display: flex;
+    flex-direction: column;
 }
 
 .header__customers--title {
@@ -429,18 +430,46 @@ MOBILE RESPONSIVENESS ↓
     header .row {
         align-items: flex-end;
     }
+    .header__description--para {
+        font-size: 16px;
+    }
 }
 
 @media (max-width: 1024px) {
     .btn__menu {
         display: block;
     }
+    .nav__link {
+        display: none;
+    }
     header .row {
         flex-direction: column;
         align-items: center;
     }
-    .nav__link {
-        display: none;
+    .header__description {
+        width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header__description, .header__img--wrapper {
+        width: 100%;
+        max-width: 512px;
+        margin: 0 auto;
+    }
+    .header__description--para {
+        margin: 20px 0;
+    }
+    .header__customers {
+        justify-content: center;
+        align-items: center;
+    }
+        .header__customers--title, .header__img--wrapper {
+        margin-top: 48px;
+    }
+    .header__customers--img {
+        padding: 0px;
     }
     footer {
         padding: 80px 32px;
@@ -472,5 +501,26 @@ MOBILE RESPONSIVENESS ↓
     }
     main {
         margin-bottom: 80px;
+    }
+        .header__email {
+        flex-direction: column;
+        height: auto;
+    }
+    .header__email--input {
+        position: static;
+        padding: 16px 0;
+        padding-left: 32px;
+        line-height: 1.5;
+    }
+        .header__email--btn {
+        width: 100%;
+        padding: 16px 0;
+        margin: 16px 0;
+        margin-bottom: 0px;
+        line-height: 1.5;
+    }
+        .header__customers--title {
+        font-size: 14px;
+        letter-spacing: 0.05em;
     }
 }
