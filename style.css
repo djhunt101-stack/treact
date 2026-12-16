@@ -1631,13 +1631,11 @@ MOBILE RESPONSIVENESS ↓
     margin-bottom: 80px;
   }
   .footer__columns {
-    justify-content: center;
+    justify-content: flex-start;
   }
   .footer__col {
     width: auto;
     padding: 0 16px;
-    text-align: center;
-    align-items: center;
   }
   .footer__info--copyright {
     font-size: 14px;
